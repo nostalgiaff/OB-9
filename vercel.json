@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/ver.php", "destination": "/api/ver" },
+    { "source": "/api/ver.php", "destination": "/api/ver" }
+  ]
+}
